@@ -79,10 +79,10 @@
 
 <div class="identidad" id="identidad">
   <h1 class="nombre" id="nombre">Santiago<br>Natalichio Bestosini</h1>
-  <p class="rol" id="rol"><b>Software developer</b> · full stack · GIS · testing</p>
+  <p class="rol" id="rol"><b>Software developer</b> · backend · cloud</p>
   <div class="stack mono" id="stack">
-    <span>Python</span><span>TypeScript</span><span>FastAPI</span><span>Rails</span>
-    <span>React</span><span>PostGIS</span><span>Docker</span>
+    <span>Python</span><span>Go</span><span>AWS</span><span>Terraform</span>
+    <span>FastAPI</span><span>Rails</span><span>PostgreSQL</span>
   </div>
 </div>
 
@@ -97,7 +97,7 @@
     <div class="k">Proj.</div><div class="v">HIDRAGIS · GIDAS UTN</div>
   </div>
 </div>
-<div class="rev mono" id="rev">Rev. 2026-11 · github.com/Sanntinat</div>
+<div class="rev mono" id="rev">Rev. 2026-12 · github.com/Sanntinat</div>
 
 <script>
 const v = new URLSearchParams(location.search).get("v") || "github-dark";
@@ -120,7 +120,7 @@ if (v === "linkedin") {
   place($("identidad"), { left: "984px", top: "64px", width: "560px" });
   $("nombre").innerHTML = "Software developer";
   place($("nombre"), { fontSize: "58px" });
-  $("rol").innerHTML = "<b>Full stack · GIS · testing</b><br>Building HIDRAGIS, a flood early-warning<br>system, at GIDAS · UTN";
+  $("rol").innerHTML = "<b>Backend · cloud · Python, Go, AWS</b><br>Building HIDRAGIS, a flood early-warning<br>system, at GIDAS · UTN";
   place($("rol"), { fontSize: "19px", lineHeight: "1.4" });
   place($("rev"), { right: "40px", bottom: "30px" });
   $("stack").lastElementChild.remove();   // seis entran en un renglón
