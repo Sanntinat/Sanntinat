@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-I'm a software developer focused on backend and cloud work. I already hold the Systems Analyst degree from UTN (2025) and I'm finishing Information Systems Engineering there, graduating in December 2026. I write services in Python, Go and Ruby on Rails, I write the tests alongside the feature, and lately I deploy to AWS with Terraform. I'm looking for a junior developer or analyst role.
+I'm a software developer focused on backend and cloud work. I hold the Systems Analyst degree from UTN (2025) and I graduated in Information Systems Engineering there in December 2026 (diploma pending). I write services in Python, Go and Ruby on Rails, I write the tests alongside the feature, and lately I deploy to AWS with Terraform. I'm looking for a junior developer or analyst role.
 
 Buenos Aires, Argentina · Spanish (native) · English (B2, Cambridge First Certificate)
 
